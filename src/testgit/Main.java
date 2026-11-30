@@ -15,7 +15,7 @@ public class Main {
      */
     public static void main(String[] args) {
         // TODO code application logic here
-        System.out.println("A : à compléter");
+        System.out.println("A : Eliott Charbaux");
         System.out.println("B : à compléter");
         System.out.println("C : à compléter");
     }
